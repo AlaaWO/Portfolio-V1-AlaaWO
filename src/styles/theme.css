@@ -1,0 +1,82 @@
+/* ==========================================================================
+   COMMON PORTFOLIO THEME & DESIGN TOKENS
+   Edit fonts, colors, heat-map palettes, glass surfaces, and radii here to
+   update the look and feel across the entire portfolio.
+   ========================================================================== */
+
+/* Optional: If you add a local Brittany font file to /public/fonts/Brittany.woff2,
+   uncomment the @font-face block below and it will be used automatically.
+@font-face {
+  font-family: "Brittany";
+  src: url("/fonts/Brittany.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+:root {
+  /* ── Typography ──────────────────────────────────────────────────────── */
+  --font-script: "Bodoni Moda", "Didot", "Bodoni MT", Georgia, serif;
+  --font-greeting-sans: "Saira", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-heat-word: "Plus Jakarta Sans";
+
+  /* ── Core Surface & Space Palette (60-30-10) ─────────────────────────── */
+  --color-bg-void: #000000;
+  --color-bg-space: #08050a;
+  --color-bg-cosmos-deep: #0b0913;
+  --color-bg-cosmos-glow: #181a2a;
+  --color-surface-elevated: rgba(18, 16, 26, 0.72);
+  --color-surface-card: rgba(20, 18, 30, 0.62);
+
+  /* ── Glassmorphism Surface Tokens ────────────────────────────────────── */
+  --glass-bg: rgba(14, 12, 22, 0.46);
+  --glass-bg-strong: rgba(16, 14, 24, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-highlight: rgba(255, 255, 255, 0.22);
+  --glass-blur: 22px;
+
+  /* ── Text Hierarchy (Dark Mode Optical Compensation) ─────────────────── */
+  --color-text-primary: #f7f6fb;
+  --color-text-secondary: #c9c6d6;
+  --color-text-muted: #8f8b9e;
+
+  /* ── Heat Map Gradient Palette (matches Neon LUT in HeatWord) ────────── */
+  --heat-core-navy: #061250;
+  --heat-deep-blue: #0c2c96;
+  --heat-electric-blue: #2878f5;
+  --heat-cyan: #78d7ff;
+  --heat-yellow: #ffe464;
+  --heat-orange: #ff9628;
+  --heat-red: #ff323c;
+  --heat-magenta: #ff5abe;
+  --heat-pink-rim: #ff96e1;
+
+  --gradient-heatmap: linear-gradient(
+    90deg,
+    var(--heat-deep-blue) 0%,
+    var(--heat-electric-blue) 18%,
+    var(--heat-cyan) 36%,
+    var(--heat-yellow) 54%,
+    var(--heat-orange) 68%,
+    var(--heat-red) 82%,
+    var(--heat-magenta) 92%,
+    var(--heat-pink-rim) 100%
+  );
+
+  /* ── Accent & Interactive States ─────────────────────────────────────── */
+  --color-accent: #ff9628;
+  --color-accent-warm: #ffa979;
+  --color-accent-cool: #78d7ff;
+  --color-focus-ring: #78d7ff;
+
+  /* ── Spacing, Radii & Motion ─────────────────────────────────────────── */
+  --radius-panel: 24px;
+  --radius-card: 18px;
+  --radius-control: 12px;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration-medium: 420ms;
+}

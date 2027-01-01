@@ -1,0 +1,8 @@
+{
+  "name": "Remix Alaa — Portfolio",
+  "description": "Interactive creative engineering portfolio featuring heat-map typography, WebGL black hole physics, holographic skill stickers, and a dither veil contact showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
